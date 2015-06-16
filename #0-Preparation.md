@@ -13,6 +13,7 @@ Android device: what you need to install:
 * [USB popup prevention](https://play.google.com/store/apps/details?id=sakulstra.usbdummy)
 * [Linux Deploy](https://play.google.com/store/apps/details?id=ru.meefik.linuxdeploy)
 * [3C CPU Manager](https://play.google.com/store/apps/details?id=ccc71.st.cpu) - Preinstalled in OMA-Rom
+* Optional: install the [Xposed Framework](http://repo.xposed.info/module/de.robv.android.xposed.installer) and its GravityBox [KK] Module to enhance you gui (Screenshots and much more)
 
 Android Device: Internal or External SD-Card:
 * Download and extract the latest Image from my [Image-Folder](https://drive.google.com/folderview?id=0B5FaJbImIPdOfkx3R190OUxCeUFMSGRvLTJicDdBQUNfaV9ZaXl1b1E1QUdJbFVmVi0yWFU&usp=sharing) to either your internal sd-card or your external sd-card. For the Pipo P7 there's more than enough space on the internal one.
