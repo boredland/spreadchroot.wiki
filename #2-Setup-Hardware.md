@@ -4,7 +4,7 @@ What you'll need:
 * USB Micro-B (male) to USB Type-A (female) adaptor
 * Some aluminum foil and a raw cable (1m)
 * Optional: a footpedal and a tablet car-mount
-
+Edit: 1-2 do not work well. We'll have to search for a better solution.
 1. Tape the aluminium foil to the cable and stick the other end of the cable to sth. grounded. I chose the LED-Lamp of the scanner:
 ![alufoil](http://s9.postimg.org/b3mv3caz3/IMG_20150616_165810.jpg)
 ![grounding](http://s9.postimg.org/uwyyw1ocv/IMG_20150616_165829.jpg)
