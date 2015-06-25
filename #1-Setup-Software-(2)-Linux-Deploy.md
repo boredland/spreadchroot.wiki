@@ -47,6 +47,6 @@ _Port:_ 22
 
 4. Hit "Reconfigure"
 
-5. Go back to the startscreen of Linux Deploy. It will ask for SuperUser permissions, allow it.
+5. It will ask for SuperUser permissions, allow it.
 
 6. Hit Start
