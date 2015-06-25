@@ -42,8 +42,8 @@ _Port:_ 22
 - GUI - false
 - Custom scripts - true
 - List of scripts:
-* `Select the existing "/etc/init.d/myscript" press the options-button in the upper right corner, select edit and rename it to "/etc/init.d/spreadserver".
-![Edit Scripts](http://s13.postimg.org/da4i2mcef/screenshot_drive_google_com_2015_06_16_17_24_46.png)`
+* `Select the existing "/etc/init.d/myscript" press the options-button in the upper right corner, select edit and rename it to "/etc/init.d/spreadserver".`
+![Edit Scripts](http://s13.postimg.org/da4i2mcef/screenshot_drive_google_com_2015_06_16_17_24_46.png)
 
 4. Hit "Reconfigure"
 
