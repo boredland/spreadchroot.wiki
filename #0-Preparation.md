@@ -16,4 +16,5 @@ Android device: what you need to install:
 * Optional: install the [Xposed Framework](http://repo.xposed.info/module/de.robv.android.xposed.installer) and its GravityBox [KK] Module to enhance you gui (Screenshots and much more)
 
 Android Device: Internal or External SD-Card:
-* Download and extract the latest Image from my [Image-Folder](https://drive.google.com/folderview?id=0B5FaJbImIPdOfkx3R190OUxCeUFMSGRvLTJicDdBQUNfaV9ZaXl1b1E1QUdJbFVmVi0yWFU&usp=sharing) to either your internal sd-card or your external sd-card. For the Pipo P7 there's more than enough space on the internal one.
+* Download and extract the latest Image from my [Image-Folder](http://ec2-52-28-157-49.eu-central-1.compute.amazonaws.com/) to either your internal sd-card or your external sd-card. For the Pipo P7 there's more than enough space on the internal one.
+* Create a Folder named "Spreads" on either your internal or external SD-Card.
